@@ -87,6 +87,11 @@ def fetch_headlines(max_per_feed=8):
 
 
 def summarize(market_rows, headlines):
+    # Forcing a tool call with a strict input_schema makes the SDK hand back already-parsed
+    # JSON (message.content[0].input), instead of free-text that we'd have to json.loads()
+    # ourselves - that free-text parsing broke in production the moment a headline contained
+    # a quote the model didn't escape cleanly ("Unterminated string..."). Tool-use input is
+    # built by the API to match the schema, so it can't come back as broken JSON like that.
     client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
     prompt = (
         "Du bekommst Rohdaten zu gestrigen Kapitalmarkt-Schlusskursen und eine Liste "
@@ -95,23 +100,46 @@ def summarize(market_rows, headlines):
         "Makrodaten, Geopolitik mit Marktbezug - keine Boulevard- oder Ratgeberthemen) und "
         "fasse jede in genau 1 praegnantem Satz auf Deutsch zusammen. Schreibe zusaetzlich "
         "1 knappen Ueberblickssatz zum gestrigen Handelstag insgesamt, basierend auf den "
-        "Marktdaten.\n\n"
+        "Marktdaten. Rufe dafuer das Werkzeug emit_summary mit den Ergebnissen auf.\n\n"
         f"Marktdaten (JSON):\n{json.dumps(market_rows, ensure_ascii=False)}\n\n"
-        f"Rohe Schlagzeilen (JSON):\n{json.dumps(headlines, ensure_ascii=False)}\n\n"
-        "Antworte NUR mit JSON in genau dieser Form, ohne Markdown-Codeblock:\n"
-        '{"summary": "...", "headlines": ['
-        '{"title": "...", "source": "...", "note": "..."}, '
-        '{"title": "...", "source": "...", "note": "..."}, '
-        '{"title": "...", "source": "...", "note": "..."}]}'
+        f"Rohe Schlagzeilen (JSON):\n{json.dumps(headlines, ensure_ascii=False)}"
     )
+    tool = {
+        "name": "emit_summary",
+        "description": "Liefert die 3 wichtigsten Schlagzeilen mit Kurz-Einordnung plus 1 Uebersichtssatz zum Handelstag.",
+        "input_schema": {
+            "type": "object",
+            "properties": {
+                "summary": {"type": "string", "description": "1 knapper Uebersichtssatz zum gestrigen Handelstag, auf Deutsch."},
+                "headlines": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "title": {"type": "string"},
+                            "source": {"type": "string"},
+                            "note": {"type": "string", "description": "1 praegnanter erklaerender Satz auf Deutsch."},
+                        },
+                        "required": ["title", "source", "note"],
+                    },
+                },
+            },
+            "required": ["summary", "headlines"],
+        },
+    }
     message = client.messages.create(
         model=MODEL,
         max_tokens=1024,
+        tools=[tool],
+        tool_choice={"type": "tool", "name": "emit_summary"},
         messages=[{"role": "user", "content": prompt}],
     )
-    text = "".join(block.text for block in message.content if hasattr(block, "text")).strip()
-    text = re.sub(r"^```(json)?|```$", "", text, flags=re.MULTILINE).strip()
-    return json.loads(text)
+    for block in message.content:
+        if getattr(block, "type", None) == "tool_use" and block.name == "emit_summary":
+            return block.input
+    raise RuntimeError(f"no emit_summary tool call in response (stop_reason={message.stop_reason})")
 
 
 def _fmt_value(row):
