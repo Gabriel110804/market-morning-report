@@ -111,13 +111,25 @@ def summarize(market_rows, headlines):
         "candidates for them; skip tabloid or lifestyle filler. Tag each with its category. "
         "Summarize each in exactly 1 sharp sentence in English. Also write 1 short overview "
         "sentence on the day overall, covering the broad macro picture (not just index "
-        "closes) in English. Call the emit_summary tool with the results.\n\n"
+        "closes) in English.\n\n"
+        "Additionally, separately from the headline picks: scan the SAME raw headlines for any "
+        "that attribute a market view to a named analyst, strategist, bank or research house "
+        "(e.g. 'Goldman says...', 'JPMorgan expects...', 'strategists at X warn...'). If you "
+        "find any, write a short, neutral 'analyst_views' paragraph (2-4 sentences) reporting "
+        "what they are saying, naming the firm/person each time, and including both bullish and "
+        "bearish framing if both appear - this is reported third-party opinion, not your own "
+        "view. Do not add forecasts, firms or figures that are not actually backed by one of the "
+        "raw headlines, and do not phrase anything as advice to the reader ('you should...', "
+        "'now is a good time to...') - report what others are saying, never a recommendation of "
+        "your own. If none of the raw headlines carry an attributable analyst view, set "
+        "analyst_views to an empty string rather than inventing one. Call the emit_summary tool "
+        "with the results.\n\n"
         f"Market data (JSON):\n{json.dumps(market_rows, ensure_ascii=False)}\n\n"
         f"Raw headlines (JSON):\n{json.dumps(headlines, ensure_ascii=False)}"
     )
     tool = {
         "name": "emit_summary",
-        "description": "Delivers a well-rounded set of headlines (markets/macro, crypto, AI) with a short explanatory note each, plus 1 overview sentence for the day.",
+        "description": "Delivers a well-rounded set of headlines (markets/macro, crypto, AI) with a short explanatory note each, 1 overview sentence for the day, and an optional neutral summary of named analysts' reported views.",
         "input_schema": {
             "type": "object",
             "properties": {
@@ -137,8 +149,12 @@ def summarize(market_rows, headlines):
                         "required": ["title", "source", "category", "note"],
                     },
                 },
+                "analyst_views": {
+                    "type": "string",
+                    "description": "2-4 neutral sentences reporting named analysts'/strategists' views found in the raw headlines, attributed by firm or person, bull and bear framing both included where present. Empty string if the raw headlines carry no attributable analyst view. Never phrased as advice to the reader.",
+                },
             },
-            "required": ["summary", "headlines"],
+            "required": ["summary", "headlines", "analyst_views"],
         },
     }
     message = client.messages.create(
@@ -225,6 +241,18 @@ def render_html(report):
     summary = report.get("summary") or ""
     summary_html = f'<p class="summary">{summary}</p>' if summary else ""
 
+    analyst_views = report.get("analyst_views") or ""
+    if analyst_views:
+        analyst_html = (
+            '<h2>What Analysts Are Saying</h2>'
+            f'<p class="analyst">{analyst_views}</p>'
+            '<p class="disclaimer">Reported third-party opinion from the headlines above, '
+            "not Claude's own view or a recommendation. Not investment advice - talk to a "
+            "licensed advisor before acting on anything here.</p>"
+        )
+    else:
+        analyst_html = ""
+
     generated_at = report.get("generated_at", "")
 
     return f"""<!DOCTYPE html>
@@ -257,6 +285,8 @@ def render_html(report):
   .h-note {{ color:#FFFFFFD9; font-size:15px; line-height:1.4; margin-bottom:4px; }}
   .h-source {{ color:#FFFFFF8C; font-size:13px; }}
   .muted {{ color:#FFFFFF8C; font-size:15px; }}
+  .analyst {{ font-size:15px; line-height:1.5; color:#FFFFFFD9; margin:0 0 8px; }}
+  .disclaimer {{ font-size:12px; line-height:1.4; color:#FFFFFF66; margin:0; }}
   .footer {{ color:#FFFFFF66; font-size:12px; margin-top:32px; }}
 </style>
 </head>
@@ -271,6 +301,7 @@ def render_html(report):
   {'<h2>Crypto</h2>' + chr(10) + crypto_html if crypto_html else ''}
   <h2>Round-Up</h2>
   {headlines_html}
+  {analyst_html}
   <p class="footer">Generated {generated_at} UTC &middot; GitHub Actions + Claude</p>
 </div>
 </body>
@@ -300,6 +331,7 @@ def main():
         "crypto": [by_name[n] for n in ("Bitcoin", "Ethereum") if n in by_name],
         "headlines": synthesized.get("headlines", []),
         "summary": synthesized.get("summary", ""),
+        "analyst_views": synthesized.get("analyst_views", ""),
     }
 
     os.makedirs(OUT_DIR, exist_ok=True)
