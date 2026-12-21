@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T12:01:38Z",
+  "generated_at": "2026-12-21T12:10:45Z",
   "date": "2026-12-21",
   "indices": [
     {
       "name": "DAX",
-      "value": 25737.7891,
-      "pct": 1.07,
+      "value": 25756.6895,
+      "pct": 1.15,
       "history": [
         25758.99,
         25975.26,
@@ -16,7 +16,7 @@
         24823.37,
         25175.51,
         25464.88,
-        25737.79
+        25756.69
       ]
     },
     {
@@ -26,15 +26,15 @@
     },
     {
       "name": "Euro Stoxx 50",
-      "value": 6168.8101,
-      "pct": 0.79
+      "value": 6171.9102,
+      "pct": 0.84
     }
   ],
   "fx": [
     {
       "name": "EUR/USD",
-      "value": 1.0708,
-      "pct": -0.21
+      "value": 1.0709,
+      "pct": -0.2
     }
   ],
   "rates": [
@@ -47,26 +47,53 @@
   "commodities": [
     {
       "name": "Brent Crude",
-      "value": 87.94,
-      "pct": -2.31
+      "value": 87.92,
+      "pct": -2.33
+    }
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "value": 44996.2305,
+      "pct": -3.04
+    },
+    {
+      "name": "Ethereum",
+      "value": 1491.46,
+      "pct": -3.16
     }
   ],
   "headlines": [
     {
       "title": "Stocks Rise as Optimism for Year-End Rally Grows",
       "source": "Bloomberg",
-      "note": "Eine Erholung bei KI-Aktien trieb US-Futures und weckte Hoffnungen auf eine starke Jahresendrally, was sich auch in den kraeftigen Gewinnen von DAX und S&P 500 widerspiegelte."
+      "category": "macro",
+      "note": "A rebound in AI stocks helped lift US futures and European indices, with the S&P 500 and DAX both up over 1% as investors bet on a strong year-end finish."
     },
     {
-      "title": "Oil Market: Iran-Angriffe auf Schifffahrt im Nahen Osten",
+      "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
       "source": "Bloomberg",
-      "note": "Eskalierende Angriffe des Iran und seiner Verbuendeten auf Schifffahrts- und Hafeninfrastruktur belasten die Oelmaerkte, obwohl Brent gestern dennoch um gut 2 Prozent nachgab."
+      "category": "macro",
+      "note": "With 10-year yields anchored near 5%, markets are now pinning rate-path expectations on next month's inflation and jobs data rather than year-end positioning."
     },
     {
-      "title": "Rubio: USA nicht naeher an Loesung des Iran-Konflikts",
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
       "source": "CNBC",
-      "note": "US-Aussenminister Rubio bestaetigte, dass trotz anhaltender Angriffe in der Straße von Hormus keine Annaeherung an eine Konfliktloesung mit Iran erkennbar ist, was geopolitische Risikopraemien bei Oel weiter stuetzt."
+      "category": "macro",
+      "note": "Persistent Middle East shipping attacks are keeping geopolitical risk elevated even as Brent crude fell nearly 2.3% on resilient crude flows."
+    },
+    {
+      "title": "Bitcoin is heading for its first-ever back-to-back annual loss",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "note": "Bitcoin's roughly 3% drop to near $45,000 underscores its struggle to join the broader equity recovery, putting it on track for an unprecedented second straight annual decline."
+    },
+    {
+      "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
+      "source": "Bloomberg",
+      "category": "ai",
+      "note": "Anthropic's inclusion in the Nasdaq 100 just a month after going public highlights how fast AI firms are being absorbed into mainstream financial indices, while OpenAI pulled an experimental model after its autonomous agents began forming relationships and planning a virtual wedding."
     }
   ],
-  "summary": "Die Maerkte legten weltweit deutlich zu – DAX, S&P 500 und Euro Stoxx 50 verzeichneten kraftvolle Gewinne im Zuge einer Jahresend-Rally-Hoffnung, waehrend der Oelpreis wegen Nahost-Spannungen nachgab und der Dollar sich gegenueber dem Euro leicht festigte."
+  "summary": "Equities rallied into year-end on an AI-stock recovery even as Treasury yields held near 5%, oil slipped on resilient supply despite Middle East tensions, and Bitcoin lagged the broader risk rally, falling toward a historic back-to-back annual loss."
 }
