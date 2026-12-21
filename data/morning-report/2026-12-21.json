@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T10:57:17Z",
+  "generated_at": "2026-12-21T10:58:53Z",
   "date": "2026-12-21",
   "indices": [
     {
       "name": "DAX",
-      "value": 25692.4609,
-      "pct": 0.89,
+      "value": 25699.6094,
+      "pct": 0.92,
       "history": [
         25758.99,
         25975.26,
@@ -16,7 +16,7 @@
         24823.37,
         25175.51,
         25464.88,
-        25692.46
+        25699.61
       ]
     },
     {
@@ -26,29 +26,29 @@
     },
     {
       "name": "Euro Stoxx 50",
-      "value": 6159.8599,
-      "pct": 0.64
+      "value": 6160.5298,
+      "pct": 0.65
     }
   ],
   "fx": [
     {
       "name": "EUR/USD",
-      "value": 1.071,
-      "pct": -0.19
+      "value": 1.0711,
+      "pct": -0.18
     }
   ],
   "rates": [
     {
       "name": "US 10Y Treasury",
-      "value": 0.4979,
+      "value": 4.979,
       "pct": 0.16
     }
   ],
   "commodities": [
     {
       "name": "Brent Crude",
-      "value": 87.82,
-      "pct": -2.44
+      "value": 87.78,
+      "pct": -2.49
     }
   ],
   "headlines": [],
