@@ -31,7 +31,7 @@ TICKERS = {
     "S&P 500": "^GSPC",
     "Euro Stoxx 50": "^STOXX50E",
     "EUR/USD": "EURUSD=X",
-    "US 10Y Treasury": "^TNX",  # Yahoo reports this *10, e.g. 42.3 -> 4.23%
+    "US 10Y Treasury": "^TNX",  # already the yield in percent, e.g. 4.23 -> 4.23%
     "Brent Crude": "BZ=F",
 }
 
@@ -58,7 +58,7 @@ def fetch_market_data():
                 print(f"WARN: not enough data for {name} ({ticker})", file=sys.stderr)
                 continue
             now, was = float(closes.iloc[-1]), float(closes.iloc[-2])
-            value = now / 10 if ticker == "^TNX" else now
+            value = now  # yfinance's ^TNX already returns the yield directly in percent
             pct = round((now / was - 1) * 100, 2)
             row = {"name": name, "value": round(value, 4), "pct": pct}
             if name == "DAX":
