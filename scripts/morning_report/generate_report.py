@@ -45,6 +45,7 @@ RSS_FEEDS = [
 ]
 
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "data", "morning-report")
+DOCS_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "docs")
 MODEL = "claude-sonnet-5"
 
 
@@ -113,6 +114,116 @@ def summarize(market_rows, headlines):
     return json.loads(text)
 
 
+def _fmt_value(row):
+    name = row["name"]
+    if "/" in name:
+        return f'{row["value"]:.4f}'
+    if "Treasury" in name or "Bund" in name:
+        return f'{row["value"]:.2f}%'
+    if "Crude" in name or "Oil" in name:
+        return f'${row["value"]:.2f}'
+    return f'{row["value"]:,.0f}'.replace(",", ".")
+
+
+def _fmt_pct(pct):
+    sign = "+" if pct > 0 else ""
+    return f"{sign}{pct:.2f}%".replace(".", ",")
+
+
+def render_html(report):
+    """A short, readable page for the day's report - what the widget's tap links to."""
+    rows = (
+        report.get("indices", []) + report.get("fx", [])
+        + report.get("rates", []) + report.get("commodities", [])
+    )
+    date_str = report.get("date", "")
+    try:
+        weekday = datetime.strptime(date_str, "%Y-%m-%d").strftime("%A, %d.%m.%Y")
+        WEEKDAYS_DE = {"Monday": "Montag", "Tuesday": "Dienstag", "Wednesday": "Mittwoch",
+                       "Thursday": "Donnerstag", "Friday": "Freitag", "Saturday": "Samstag",
+                       "Sunday": "Sonntag"}
+        for en, de in WEEKDAYS_DE.items():
+            weekday = weekday.replace(en, de)
+    except ValueError:
+        weekday = date_str
+
+    def row_html(r):
+        pct = r["pct"]
+        color = "#3DDC84" if pct > 0 else ("#FF6B6B" if pct < 0 else "#FFFFFFB3")
+        return (
+            '<div class="row">'
+            f'<span class="name">{r["name"]}</span>'
+            f'<span class="value">{_fmt_value(r)}</span>'
+            f'<span class="pct" style="color:{color}">{_fmt_pct(pct)}</span>'
+            "</div>"
+        )
+
+    rows_html = "\n".join(row_html(r) for r in rows)
+
+    headlines = report.get("headlines", [])
+    if headlines:
+        headlines_html = "\n".join(
+            '<div class="headline">'
+            f'<div class="h-title">{h.get("title", "")}</div>'
+            f'<div class="h-note">{h.get("note", "")}</div>'
+            f'<div class="h-source">{h.get("source", "")}</div>'
+            "</div>"
+            for h in headlines
+        )
+    else:
+        headlines_html = '<p class="muted">Noch keine Zusammenfassung - dazu muss das Repo-Secret ANTHROPIC_API_KEY gesetzt sein.</p>'
+
+    summary = report.get("summary") or ""
+    summary_html = f'<p class="summary">{summary}</p>' if summary else ""
+
+    generated_at = report.get("generated_at", "")
+
+    return f"""<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markets Brief - {date_str}</title>
+<style>
+  :root {{ color-scheme: dark; }}
+  body {{ margin:0; padding:24px 20px 48px; background:#0B1220; color:#fff;
+          font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }}
+  .wrap {{ max-width:560px; margin:0 auto; }}
+  h1 {{ font-size:22px; margin:0 0 2px; }}
+  .date {{ color:#FFFFFFB3; font-size:15px; margin:0 0 24px; }}
+  .summary {{ font-size:17px; line-height:1.5; background:#121a2b; border-radius:12px;
+              padding:16px; margin:0 0 24px; }}
+  h2 {{ font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:#FFFFFF8C;
+        margin:28px 0 10px; }}
+  .row {{ display:flex; align-items:center; gap:10px; padding:10px 0;
+          border-bottom:1px solid #FFFFFF1A; font-size:16px; }}
+  .row .name {{ flex:1 1 auto; font-weight:600; }}
+  .row .value {{ color:#FFFFFFB3; font-variant-numeric:tabular-nums; }}
+  .row .pct {{ font-weight:600; font-variant-numeric:tabular-nums; min-width:70px; text-align:right; }}
+  .headline {{ padding:14px 0; border-bottom:1px solid #FFFFFF1A; }}
+  .h-title {{ font-weight:600; font-size:16px; margin-bottom:4px; }}
+  .h-note {{ color:#FFFFFFD9; font-size:15px; line-height:1.4; margin-bottom:4px; }}
+  .h-source {{ color:#FFFFFF8C; font-size:13px; }}
+  .muted {{ color:#FFFFFF8C; font-size:15px; }}
+  .footer {{ color:#FFFFFF66; font-size:12px; margin-top:32px; }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Markets Brief</h1>
+  <p class="date">{weekday}</p>
+  {summary_html}
+  <h2>Marktdaten</h2>
+  {rows_html}
+  <h2>Top-Schlagzeilen</h2>
+  {headlines_html}
+  <p class="footer">Erzeugt {generated_at} UTC &middot; GitHub Actions + Claude</p>
+</div>
+</body>
+</html>
+"""
+
+
 def main():
     now = datetime.now(timezone.utc)
     market_rows = fetch_market_data()
@@ -143,6 +254,12 @@ def main():
         with open(path, "w", encoding="utf-8") as f:
             json.dump(report, f, ensure_ascii=False, indent=2)
     print(f"Wrote {latest_path} and {dated_path}")
+
+    os.makedirs(DOCS_DIR, exist_ok=True)
+    docs_path = os.path.join(DOCS_DIR, "index.html")
+    with open(docs_path, "w", encoding="utf-8") as f:
+        f.write(render_html(report))
+    print(f"Wrote {docs_path}")
 
 
 if __name__ == "__main__":
