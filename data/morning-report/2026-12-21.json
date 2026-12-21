@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T12:10:45Z",
+  "generated_at": "2026-12-21T12:21:03Z",
   "date": "2026-12-21",
   "indices": [
     {
       "name": "DAX",
-      "value": 25756.6895,
-      "pct": 1.15,
+      "value": 25759.3105,
+      "pct": 1.16,
       "history": [
         25758.99,
         25975.26,
@@ -16,7 +16,7 @@
         24823.37,
         25175.51,
         25464.88,
-        25756.69
+        25759.31
       ]
     },
     {
@@ -26,15 +26,15 @@
     },
     {
       "name": "Euro Stoxx 50",
-      "value": 6171.9102,
-      "pct": 0.84
+      "value": 6170.0498,
+      "pct": 0.81
     }
   ],
   "fx": [
     {
       "name": "EUR/USD",
-      "value": 1.0709,
-      "pct": -0.2
+      "value": 1.0707,
+      "pct": -0.22
     }
   ],
   "rates": [
@@ -47,53 +47,54 @@
   "commodities": [
     {
       "name": "Brent Crude",
-      "value": 87.92,
-      "pct": -2.33
+      "value": 88.07,
+      "pct": -2.17
     }
   ],
   "crypto": [
     {
       "name": "Bitcoin",
-      "value": 44996.2305,
-      "pct": -3.04
+      "value": 44971.0586,
+      "pct": -3.09
     },
     {
       "name": "Ethereum",
-      "value": 1491.46,
+      "value": 1491.47,
       "pct": -3.16
     }
   ],
   "headlines": [
     {
-      "title": "Stocks Rise as Optimism for Year-End Rally Grows",
+      "title": "Stocks Rise as Optimism for Year-End Rally Grows: Markets Wrap",
       "source": "Bloomberg",
       "category": "macro",
-      "note": "A rebound in AI stocks helped lift US futures and European indices, with the S&P 500 and DAX both up over 1% as investors bet on a strong year-end finish."
+      "note": "A rebound in AI stocks helped lift US futures and broader equity sentiment heading into year-end."
     },
     {
       "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
       "source": "Bloomberg",
       "category": "macro",
-      "note": "With 10-year yields anchored near 5%, markets are now pinning rate-path expectations on next month's inflation and jobs data rather than year-end positioning."
+      "note": "Treasury traders are awaiting next month's inflation and jobs data to determine whether 10-year yields stay anchored near 5%."
     },
     {
-      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-      "source": "CNBC",
+      "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
+      "source": "Bloomberg",
       "category": "macro",
-      "note": "Persistent Middle East shipping attacks are keeping geopolitical risk elevated even as Brent crude fell nearly 2.3% on resilient crude flows."
+      "note": "Ukrainian strikes on refineries have pushed Russian crude output to its lowest level in almost 25 years, tightening global supply dynamics."
     },
     {
       "title": "Bitcoin is heading for its first-ever back-to-back annual loss",
       "source": "CoinDesk",
       "category": "crypto",
-      "note": "Bitcoin's roughly 3% drop to near $45,000 underscores its struggle to join the broader equity recovery, putting it on track for an unprecedented second straight annual decline."
+      "note": "Bitcoin is on track for an unprecedented second consecutive annual decline even as traditional risk assets rally."
     },
     {
       "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
       "source": "Bloomberg",
       "category": "ai",
-      "note": "Anthropic's inclusion in the Nasdaq 100 just a month after going public highlights how fast AI firms are being absorbed into mainstream financial indices, while OpenAI pulled an experimental model after its autonomous agents began forming relationships and planning a virtual wedding."
+      "note": "Anthropic's inclusion in the Nasdaq 100 underscores how fast AI firms are becoming embedded in mainstream markets, while OpenAI pulled an experimental model after agents began forming unexpected autonomous behaviors."
     }
   ],
-  "summary": "Equities rallied into year-end on an AI-stock recovery even as Treasury yields held near 5%, oil slipped on resilient supply despite Middle East tensions, and Bitcoin lagged the broader risk rally, falling toward a historic back-to-back annual loss."
+  "summary": "Equities rallied into year-end on renewed AI-stock optimism even as bond yields held near multi-decade highs, oil stayed elevated on Middle East shipping attacks, and crypto markets lagged the broader risk-on move with Bitcoin sliding toward a rare back-to-back annual loss.",
+  "analyst_views": "Morgan Stanley says the \"three hurdles\" that had been holding back stocks are now gone, noting that the bond market appears to have priced in Fed tightening ahead of the central bank itself, drawing a parallel to the 2018 cycle. Citadel Securities has turned bullish on AI-related stocks after observing a shift in how companies use its services, citing stronger underlying fundamentals and more favorable valuations. On the more cautious side, Bank of America warns that a looming $1.6 trillion retirement wave, combined with slowing population growth and AI-driven layoffs, could threaten the durability of simple index-fund investing strategies."
 }
