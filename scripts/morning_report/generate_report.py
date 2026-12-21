@@ -33,15 +33,21 @@ TICKERS = {
     "EUR/USD": "EURUSD=X",
     "US 10Y Treasury": "^TNX",  # already the yield in percent, e.g. 4.23 -> 4.23%
     "Brent Crude": "BZ=F",
+    "Bitcoin": "BTC-USD",
+    "Ethereum": "ETH-USD",
 }
+CRYPTO_NAMES = {"Bitcoin", "Ethereum"}
 
-# (display source, feed url) - a mix of global and German finance/business media.
+# (display source, feed url) - finance/business media plus dedicated AI and crypto sources,
+# so the model has real candidates for those categories, not just whatever a markets feed
+# happens to carry.
 RSS_FEEDS = [
     ("Bloomberg", "https://feeds.bloomberg.com/markets/news.rss"),
     ("Financial Times", "https://www.ft.com/markets?format=rss"),
     ("MarketWatch", "https://feeds.marketwatch.com/marketwatch/topstories"),
     ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
-    ("Handelsblatt", "https://www.handelsblatt.com/contentexport/feed/finanzen"),
+    ("TechCrunch AI", "https://techcrunch.com/category/artificial-intelligence/feed/"),
+    ("CoinDesk", "https://www.coindesk.com/arc/outboundfeeds/rss"),
 ]
 
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "data", "morning-report")
@@ -94,35 +100,41 @@ def summarize(market_rows, headlines):
     # built by the API to match the schema, so it can't come back as broken JSON like that.
     client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
     prompt = (
-        "Du bekommst Rohdaten zu gestrigen Kapitalmarkt-Schlusskursen und eine Liste "
-        "roher RSS-Schlagzeilen aus Finanz- und Wirtschaftsmedien. Waehle daraus die 3 "
-        "wichtigsten, marktrelevantesten Schlagzeilen aus (Zentralbanken, M&A, Earnings, "
-        "Makrodaten, Geopolitik mit Marktbezug - keine Boulevard- oder Ratgeberthemen) und "
-        "fasse jede in genau 1 praegnantem Satz auf Deutsch zusammen. Schreibe zusaetzlich "
-        "1 knappen Ueberblickssatz zum gestrigen Handelstag insgesamt, basierend auf den "
-        "Marktdaten. Rufe dafuer das Werkzeug emit_summary mit den Ergebnissen auf.\n\n"
-        f"Marktdaten (JSON):\n{json.dumps(market_rows, ensure_ascii=False)}\n\n"
-        f"Rohe Schlagzeilen (JSON):\n{json.dumps(headlines, ensure_ascii=False)}"
+        "You get raw data on yesterday's capital-market closes (incl. Bitcoin and Ethereum) "
+        "and a list of raw RSS headlines from finance, macro, crypto and AI/tech publications. "
+        "Pick a well-rounded set of 5 headlines that together give a real round-up of the day, "
+        "spanning different areas - not just markets. Prioritize: broad macro trends (central "
+        "banks, rates, inflation, growth data, geopolitics with market impact), M&A and "
+        "earnings, crypto market developments, and genuine AI/tech advancements (new models, "
+        "research breakthroughs, major product launches - not routine corporate news). Pick at "
+        "least 1 crypto headline and at least 1 AI headline if the raw list has any genuine "
+        "candidates for them; skip tabloid or lifestyle filler. Tag each with its category. "
+        "Summarize each in exactly 1 sharp sentence in English. Also write 1 short overview "
+        "sentence on the day overall, covering the broad macro picture (not just index "
+        "closes) in English. Call the emit_summary tool with the results.\n\n"
+        f"Market data (JSON):\n{json.dumps(market_rows, ensure_ascii=False)}\n\n"
+        f"Raw headlines (JSON):\n{json.dumps(headlines, ensure_ascii=False)}"
     )
     tool = {
         "name": "emit_summary",
-        "description": "Liefert die 3 wichtigsten Schlagzeilen mit Kurz-Einordnung plus 1 Uebersichtssatz zum Handelstag.",
+        "description": "Delivers a well-rounded set of headlines (markets/macro, crypto, AI) with a short explanatory note each, plus 1 overview sentence for the day.",
         "input_schema": {
             "type": "object",
             "properties": {
-                "summary": {"type": "string", "description": "1 knapper Uebersichtssatz zum gestrigen Handelstag, auf Deutsch."},
+                "summary": {"type": "string", "description": "1 short overview sentence on the day overall, in English, covering the broad macro picture."},
                 "headlines": {
                     "type": "array",
-                    "minItems": 3,
-                    "maxItems": 3,
+                    "minItems": 4,
+                    "maxItems": 6,
                     "items": {
                         "type": "object",
                         "properties": {
                             "title": {"type": "string"},
                             "source": {"type": "string"},
-                            "note": {"type": "string", "description": "1 praegnanter erklaerender Satz auf Deutsch."},
+                            "category": {"type": "string", "enum": ["macro", "crypto", "ai"], "description": "macro covers markets, rates, M&A, earnings and geopolitics."},
+                            "note": {"type": "string", "description": "1 sharp explanatory sentence, in English."},
                         },
-                        "required": ["title", "source", "note"],
+                        "required": ["title", "source", "category", "note"],
                     },
                 },
             },
@@ -150,28 +162,30 @@ def _fmt_value(row):
         return f'{row["value"]:.2f}%'
     if "Crude" in name or "Oil" in name:
         return f'${row["value"]:.2f}'
-    return f'{row["value"]:,.0f}'.replace(",", ".")
+    if name in CRYPTO_NAMES:
+        return f'${row["value"]:,.0f}'
+    return f'{row["value"]:,.0f}'
 
 
 def _fmt_pct(pct):
     sign = "+" if pct > 0 else ""
-    return f"{sign}{pct:.2f}%".replace(".", ",")
+    return f"{sign}{pct:.2f}%"
+
+
+CATEGORY_LABELS = {"macro": "MACRO", "crypto": "CRYPTO", "ai": "AI"}
+CATEGORY_COLORS = {"macro": "#7AA2F7", "crypto": "#F0B65A", "ai": "#B78CF2"}
 
 
 def render_html(report):
     """A short, readable page for the day's report - what the widget's tap links to."""
-    rows = (
+    market_rows = (
         report.get("indices", []) + report.get("fx", [])
         + report.get("rates", []) + report.get("commodities", [])
     )
+    crypto_rows = report.get("crypto", [])
     date_str = report.get("date", "")
     try:
-        weekday = datetime.strptime(date_str, "%Y-%m-%d").strftime("%A, %d.%m.%Y")
-        WEEKDAYS_DE = {"Monday": "Montag", "Tuesday": "Dienstag", "Wednesday": "Mittwoch",
-                       "Thursday": "Donnerstag", "Friday": "Freitag", "Saturday": "Samstag",
-                       "Sunday": "Sonntag"}
-        for en, de in WEEKDAYS_DE.items():
-            weekday = weekday.replace(en, de)
+        weekday = datetime.strptime(date_str, "%Y-%m-%d").strftime("%A, %B %d, %Y")
     except ValueError:
         weekday = date_str
 
@@ -186,20 +200,27 @@ def render_html(report):
             "</div>"
         )
 
-    rows_html = "\n".join(row_html(r) for r in rows)
+    rows_html = "\n".join(row_html(r) for r in market_rows)
+    crypto_html = "\n".join(row_html(r) for r in crypto_rows)
 
-    headlines = report.get("headlines", [])
-    if headlines:
-        headlines_html = "\n".join(
+    def headline_html(h):
+        cat = h.get("category", "macro")
+        label = CATEGORY_LABELS.get(cat, cat.upper())
+        color = CATEGORY_COLORS.get(cat, "#7AA2F7")
+        return (
             '<div class="headline">'
+            f'<span class="h-cat" style="color:{color};border-color:{color}66">{label}</span>'
             f'<div class="h-title">{h.get("title", "")}</div>'
             f'<div class="h-note">{h.get("note", "")}</div>'
             f'<div class="h-source">{h.get("source", "")}</div>'
             "</div>"
-            for h in headlines
         )
+
+    headlines = report.get("headlines", [])
+    if headlines:
+        headlines_html = "\n".join(headline_html(h) for h in headlines)
     else:
-        headlines_html = '<p class="muted">Noch keine Zusammenfassung - dazu muss das Repo-Secret ANTHROPIC_API_KEY gesetzt sein.</p>'
+        headlines_html = '<p class="muted">No round-up yet - the repo secret ANTHROPIC_API_KEY needs to be set for this.</p>'
 
     summary = report.get("summary") or ""
     summary_html = f'<p class="summary">{summary}</p>' if summary else ""
@@ -207,7 +228,7 @@ def render_html(report):
     generated_at = report.get("generated_at", "")
 
     return f"""<!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -218,7 +239,8 @@ def render_html(report):
           font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }}
   .wrap {{ max-width:560px; margin:0 auto; }}
   h1 {{ font-size:22px; margin:0 0 2px; }}
-  .date {{ color:#FFFFFFB3; font-size:15px; margin:0 0 24px; }}
+  .date {{ color:#FFFFFFB3; font-size:15px; margin:0 0 2px; }}
+  .subtitle {{ color:#FFFFFF66; font-size:13px; letter-spacing:.04em; text-transform:uppercase; margin:0 0 24px; }}
   .summary {{ font-size:17px; line-height:1.5; background:#121a2b; border-radius:12px;
               padding:16px; margin:0 0 24px; }}
   h2 {{ font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:#FFFFFF8C;
@@ -229,6 +251,8 @@ def render_html(report):
   .row .value {{ color:#FFFFFFB3; font-variant-numeric:tabular-nums; }}
   .row .pct {{ font-weight:600; font-variant-numeric:tabular-nums; min-width:70px; text-align:right; }}
   .headline {{ padding:14px 0; border-bottom:1px solid #FFFFFF1A; }}
+  .h-cat {{ display:inline-block; font-size:11px; font-weight:700; letter-spacing:.06em;
+            border:1px solid; border-radius:6px; padding:2px 6px; margin-bottom:6px; }}
   .h-title {{ font-weight:600; font-size:16px; margin-bottom:4px; }}
   .h-note {{ color:#FFFFFFD9; font-size:15px; line-height:1.4; margin-bottom:4px; }}
   .h-source {{ color:#FFFFFF8C; font-size:13px; }}
@@ -240,12 +264,14 @@ def render_html(report):
 <div class="wrap">
   <h1>Markets Brief</h1>
   <p class="date">{weekday}</p>
+  <p class="subtitle">Macro &middot; Crypto &middot; AI round-up</p>
   {summary_html}
-  <h2>Marktdaten</h2>
+  <h2>Markets</h2>
   {rows_html}
-  <h2>Top-Schlagzeilen</h2>
+  {'<h2>Crypto</h2>' + chr(10) + crypto_html if crypto_html else ''}
+  <h2>Round-Up</h2>
   {headlines_html}
-  <p class="footer">Erzeugt {generated_at} UTC &middot; GitHub Actions + Claude</p>
+  <p class="footer">Generated {generated_at} UTC &middot; GitHub Actions + Claude</p>
 </div>
 </body>
 </html>
@@ -271,6 +297,7 @@ def main():
         "fx": [by_name[n] for n in ("EUR/USD",) if n in by_name],
         "rates": [by_name[n] for n in ("US 10Y Treasury",) if n in by_name],
         "commodities": [by_name[n] for n in ("Brent Crude",) if n in by_name],
+        "crypto": [by_name[n] for n in ("Bitcoin", "Ethereum") if n in by_name],
         "headlines": synthesized.get("headlines", []),
         "summary": synthesized.get("summary", ""),
     }
