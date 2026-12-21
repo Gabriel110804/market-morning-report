@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T11:59:45Z",
+  "generated_at": "2026-12-21T12:01:38Z",
   "date": "2026-12-21",
   "indices": [
     {
       "name": "DAX",
-      "value": 25743.1504,
-      "pct": 1.09,
+      "value": 25737.7891,
+      "pct": 1.07,
       "history": [
         25758.99,
         25975.26,
@@ -16,7 +16,7 @@
         24823.37,
         25175.51,
         25464.88,
-        25743.15
+        25737.79
       ]
     },
     {
@@ -26,15 +26,15 @@
     },
     {
       "name": "Euro Stoxx 50",
-      "value": 6169.9902,
-      "pct": 0.81
+      "value": 6168.8101,
+      "pct": 0.79
     }
   ],
   "fx": [
     {
       "name": "EUR/USD",
-      "value": 1.0709,
-      "pct": -0.2
+      "value": 1.0708,
+      "pct": -0.21
     }
   ],
   "rates": [
@@ -47,10 +47,26 @@
   "commodities": [
     {
       "name": "Brent Crude",
-      "value": 87.96,
-      "pct": -2.29
+      "value": 87.94,
+      "pct": -2.31
     }
   ],
-  "headlines": [],
-  "summary": ""
+  "headlines": [
+    {
+      "title": "Stocks Rise as Optimism for Year-End Rally Grows",
+      "source": "Bloomberg",
+      "note": "Eine Erholung bei KI-Aktien trieb US-Futures und weckte Hoffnungen auf eine starke Jahresendrally, was sich auch in den kraeftigen Gewinnen von DAX und S&P 500 widerspiegelte."
+    },
+    {
+      "title": "Oil Market: Iran-Angriffe auf Schifffahrt im Nahen Osten",
+      "source": "Bloomberg",
+      "note": "Eskalierende Angriffe des Iran und seiner Verbuendeten auf Schifffahrts- und Hafeninfrastruktur belasten die Oelmaerkte, obwohl Brent gestern dennoch um gut 2 Prozent nachgab."
+    },
+    {
+      "title": "Rubio: USA nicht naeher an Loesung des Iran-Konflikts",
+      "source": "CNBC",
+      "note": "US-Aussenminister Rubio bestaetigte, dass trotz anhaltender Angriffe in der Straße von Hormus keine Annaeherung an eine Konfliktloesung mit Iran erkennbar ist, was geopolitische Risikopraemien bei Oel weiter stuetzt."
+    }
+  ],
+  "summary": "Die Maerkte legten weltweit deutlich zu – DAX, S&P 500 und Euro Stoxx 50 verzeichneten kraftvolle Gewinne im Zuge einer Jahresend-Rally-Hoffnung, waehrend der Oelpreis wegen Nahost-Spannungen nachgab und der Dollar sich gegenueber dem Euro leicht festigte."
 }
