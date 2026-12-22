@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-21T12:21:03Z",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-22T12:55:42Z",
+  "date": "2026-12-22",
   "indices": [
     {
       "name": "DAX",
-      "value": 25759.3105,
-      "pct": 1.16,
+      "value": 25928.1992,
+      "pct": 0.55,
       "history": [
-        25758.99,
         25975.26,
         25605.05,
         25315.6,
@@ -16,85 +15,86 @@
         24823.37,
         25175.51,
         25464.88,
-        25759.31
+        25786.97,
+        25928.2
       ]
     },
     {
       "name": "S&P 500",
-      "value": 7301.3301,
-      "pct": 1.46
+      "value": 7349.1602,
+      "pct": 0.66
     },
     {
       "name": "Euro Stoxx 50",
-      "value": 6170.0498,
-      "pct": 0.81
+      "value": 6169.5098,
+      "pct": 0.15
     }
   ],
   "fx": [
     {
       "name": "EUR/USD",
-      "value": 1.0707,
-      "pct": -0.22
+      "value": 1.0694,
+      "pct": 0.13
     }
   ],
   "rates": [
     {
       "name": "US 10Y Treasury",
-      "value": 4.979,
-      "pct": 0.16
+      "value": 5.01,
+      "pct": 0.62
     }
   ],
   "commodities": [
     {
       "name": "Brent Crude",
-      "value": 88.07,
-      "pct": -2.17
+      "value": 90.17,
+      "pct": -0.49
     }
   ],
   "crypto": [
     {
       "name": "Bitcoin",
-      "value": 44971.0586,
-      "pct": -3.09
+      "value": 45163.0195,
+      "pct": 0.4
     },
     {
       "name": "Ethereum",
-      "value": 1491.47,
-      "pct": -3.16
+      "value": 1463.03,
+      "pct": -1.52
     }
   ],
   "headlines": [
     {
-      "title": "Stocks Rise as Optimism for Year-End Rally Grows: Markets Wrap",
+      "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
       "source": "Bloomberg",
       "category": "macro",
-      "note": "A rebound in AI stocks helped lift US futures and broader equity sentiment heading into year-end."
+      "note": "Congress passed legislation tightening China's access to AI chips, sparking a global semiconductor selloff and risking Beijing retaliation."
     },
     {
-      "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-      "source": "Bloomberg",
+      "title": "Euro set for biggest yearly drop in more than a decade",
+      "source": "Financial Times",
       "category": "macro",
-      "note": "Treasury traders are awaiting next month's inflation and jobs data to determine whether 10-year yields stay anchored near 5%."
+      "note": "A French bond-market selloff and elevated energy prices have erased most of the euro's prior-year gains, putting it on track for its worst year since 2015 or earlier."
     },
     {
-      "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
-      "source": "Bloomberg",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "source": "CNBC",
       "category": "macro",
-      "note": "Ukrainian strikes on refineries have pushed Russian crude output to its lowest level in almost 25 years, tightening global supply dynamics."
+      "note": "Treasury yields held steady above the 5% threshold as markets awaited a closely watched inflation report during a holiday-shortened week."
     },
     {
-      "title": "Bitcoin is heading for its first-ever back-to-back annual loss",
+      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
       "source": "CoinDesk",
       "category": "crypto",
-      "note": "Bitcoin is on track for an unprecedented second consecutive annual decline even as traditional risk assets rally."
+      "note": "Bitcoin's rally stalled as the new US chip export restrictions rattled risk assets broadly, including crypto markets."
     },
     {
-      "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
-      "source": "Bloomberg",
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "source": "CNBC",
       "category": "ai",
-      "note": "Anthropic's inclusion in the Nasdaq 100 underscores how fast AI firms are becoming embedded in mainstream markets, while OpenAI pulled an experimental model after agents began forming unexpected autonomous behaviors."
+      "note": "The two leading AI labs accelerated model releases late in the year even as cybersecurity concerns around their technology mounted."
     }
   ],
-  "summary": "Equities rallied into year-end on renewed AI-stock optimism even as bond yields held near multi-decade highs, oil stayed elevated on Middle East shipping attacks, and crypto markets lagged the broader risk-on move with Bitcoin sliding toward a rare back-to-back annual loss.",
-  "analyst_views": "Morgan Stanley says the \"three hurdles\" that had been holding back stocks are now gone, noting that the bond market appears to have priced in Fed tightening ahead of the central bank itself, drawing a parallel to the 2018 cycle. Citadel Securities has turned bullish on AI-related stocks after observing a shift in how companies use its services, citing stronger underlying fundamentals and more favorable valuations. On the more cautious side, Bank of America warns that a looming $1.6 trillion retirement wave, combined with slowing population growth and AI-driven layoffs, could threaten the durability of simple index-fund investing strategies."
+  "summary": "Markets were dominated by a global chip-stock selloff after US lawmakers tightened AI chip export curbs on China, while 10-year Treasury yields held above 5% ahead of a key inflation reading and the euro headed for its worst year in over a decade.",
+  "analyst_views": "Fundstrat's Tom Lee argues a rare historical pattern in the December rebound could put the S&P 500 at 8,500 by mid-2027, while cautioning against trying to time the market. Citi strategists say stocks have \"room to breathe\" currently but note earnings revisions have slowed sharply in the final quarter, leaving the market short of a fresh catalyst. A Barclays survey of roughly 300 investors found sentiment remains bullish on AI returns even though 73% expect AI capital-expenditure spending to peak by 2028, reflecting a split between near-term optimism and longer-term caution."
 }
