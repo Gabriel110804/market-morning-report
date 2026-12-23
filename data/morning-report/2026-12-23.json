@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-23T12:36:45Z",
+  "date": "2026-12-23",
+  "indices": [
+    {
+      "name": "DAX",
+      "value": 26335.8809,
+      "pct": 2.13,
+      "history": [
+        25975.26,
+        25605.05,
+        25315.6,
+        25358.32,
+        25141.77,
+        24823.37,
+        25175.51,
+        25464.88,
+        25786.97,
+        26335.88
+      ]
+    },
+    {
+      "name": "S&P 500",
+      "value": 7349.1602,
+      "pct": 0.66
+    },
+    {
+      "name": "Euro Stoxx 50",
+      "value": 6242.96,
+      "pct": 1.34
+    }
+  ],
+  "fx": [
+    {
+      "name": "EUR/USD",
+      "value": 1.0678,
+      "pct": -0.27
+    }
+  ],
+  "rates": [
+    {
+      "name": "US 10Y Treasury",
+      "value": 5.01,
+      "pct": 0.62
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Brent Crude",
+      "value": 88.95,
+      "pct": -5.27
+    }
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "value": 47307.6484,
+      "pct": -1.41
+    },
+    {
+      "name": "Ethereum",
+      "value": 1523.08,
+      "pct": -1.42
+    }
+  ],
+  "headlines": [
+    {
+      "title": "European Gas Drops as US Rules Out Immediate Strike on Iran",
+      "source": "Bloomberg",
+      "category": "macro",
+      "note": "Energy prices eased after Trump said there is no immediate plan to attack Iran, even as regional tanker strikes continued."
+    },
+    {
+      "title": "Chip stocks fall on US export curbs",
+      "source": "Financial Times",
+      "category": "macro",
+      "note": "New legislation tightening chip exports to China hit semiconductor shares and threatens to reignite US-China trade tensions."
+    },
+    {
+      "title": "US Inflation Data Key for Fed Bets, Dollar",
+      "source": "Bloomberg",
+      "category": "macro",
+      "note": "Investors are bracing for the US PCE inflation report, which will shape expectations for the Fed's next interest-rate move."
+    },
+    {
+      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "source": "CNBC",
+      "category": "crypto",
+      "note": "Bitcoin jumped after Anthropic's Claude research eased fears that quantum computing advances could compromise the Bitcoin network."
+    },
+    {
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "source": "CNBC",
+      "category": "ai",
+      "note": "Leading AI labs are racing to monetize new voice capabilities as they compete for users and enterprise customers."
+    }
+  ],
+  "summary": "Markets rallied broadly as oil tumbled on eased Iran-strike fears and investors awaited a key US inflation report, even as chip-export tensions and quantum-security worries rippled through tech and crypto.",
+  "analyst_views": "Wall Street banks cited by the Financial Times forecast oil prices will fall in 2027 as Middle East exports return, even though the IEA's chief warns the Iran-linked energy supply shock will cast a \"dark and long shadow\" over markets. Goldman Sachs highlighted, per MarketWatch, that the S&P 500 would be trading 55% lower if returns from Fed decision days were stripped out, underscoring how central-bank-driven gains have powered the market. The Financial Times also flagged that slowing capital expenditure could be a warning sign for corporate earnings, cutting against more bullish Wall Street profit estimates, particularly in the US."
+}
