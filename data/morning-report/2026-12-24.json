@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-24T12:44:33Z",
+  "date": "2026-12-24",
+  "indices": [
+    {
+      "name": "DAX",
+      "value": 26305.6191,
+      "pct": 1.41,
+      "history": [
+        25605.05,
+        25315.6,
+        25358.32,
+        25141.77,
+        24823.37,
+        25175.51,
+        25464.88,
+        25786.97,
+        25939.93,
+        26305.62
+      ]
+    },
+    {
+      "name": "S&P 500",
+      "value": 7378.4399,
+      "pct": 0.82
+    },
+    {
+      "name": "Euro Stoxx 50",
+      "value": 6241.5,
+      "pct": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "name": "EUR/USD",
+      "value": 1.0697,
+      "pct": -0.05
+    }
+  ],
+  "rates": [
+    {
+      "name": "US 10Y Treasury",
+      "value": 5.028,
+      "pct": 0.34
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Brent Crude",
+      "value": 87.84,
+      "pct": -3.1
+    }
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "value": 48443.8086,
+      "pct": 3.07
+    },
+    {
+      "name": "Ethereum",
+      "value": 1566.15,
+      "pct": 2.76
+    }
+  ],
+  "headlines": [
+    {
+      "title": "US & China Agree to Extend Trade Truce as Diesel Falls Below $5 a Gallon",
+      "source": "Bloomberg",
+      "category": "macro",
+      "note": "Washington and Beijing extended their tariff truce by six months even as new chip-export tensions and a Congressional push on export controls threaten to reignite friction."
+    },
+    {
+      "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap",
+      "source": "Bloomberg",
+      "category": "macro",
+      "note": "US equities extended a back-to-back weekly advance as a rebound in AI-linked stocks offset lingering rate and growth concerns heading into year-end."
+    },
+    {
+      "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
+      "source": "Bloomberg",
+      "category": "crypto",
+      "note": "Bitcoin extended its recovery from a selloff tied to quantum-security fears, helped by falling oil prices and a broader risk-on tone."
+    },
+    {
+      "title": "Tom Lee Defends $188 Million Bitmine Pay Package as Shares and Ether Suffer Steep Losses",
+      "source": "CNBC",
+      "category": "crypto",
+      "note": "Bitmine's roughly 51% share-price slide and ether's 48% drop this year have intensified scrutiny of executive pay even as the firm's chairman defends his compensation."
+    },
+    {
+      "title": "Sam Altman Proposes a New Federal Agency, Says AI Safety 'Requires the Attention of the Federal Government'",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "note": "OpenAI's CEO called for dedicated federal oversight of AI, arguing current models are already surpassing humans in some important respects."
+    },
+    {
+      "title": "Cloudflare Reports 3,000% Jump in Cyberattack Response Calls in December as AI Hacking Takes Off",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "note": "Cloudflare says AI-powered hacking tools are letting attackers, including nation-states, dramatically accelerate and scale their cyber campaigns."
+    }
+  ],
+  "summary": "Markets closed broadly higher as oil slid and risk appetite improved on an AI-stock recovery and a US-China trade truce extension, even as rising Treasury yields and inflation data kept the Fed's rate path in focus.",
+  "analyst_views": "Tom Lee, chairman of Bitmine, publicly defended his $188 million pay package even as the company's shares and the ether holdings behind its strategy have fallen roughly 51% and 48% respectively this year, framing the losses as part of a longer-term bet. Separately, OpenAI's Sam Altman argued that AI models are now \"smarter than people in some important ways\" and called for a new federal agency to oversee AI safety, a warning framed around systemic risk rather than near-term market pricing."
+}
