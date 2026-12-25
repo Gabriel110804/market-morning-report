@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-25T12:32:34Z",
+  "date": "2026-12-25",
+  "indices": [
+    {
+      "name": "DAX",
+      "value": 26305.6191,
+      "pct": 1.41,
+      "history": [
+        25605.05,
+        25315.6,
+        25358.32,
+        25141.77,
+        24823.37,
+        25175.51,
+        25464.88,
+        25786.97,
+        25939.93,
+        26305.62
+      ]
+    },
+    {
+      "name": "S&P 500",
+      "value": 7430.9302,
+      "pct": 0.71
+    },
+    {
+      "name": "Euro Stoxx 50",
+      "value": 6257.1899,
+      "pct": 0.25
+    }
+  ],
+  "fx": [
+    {
+      "name": "EUR/USD",
+      "value": 1.0716,
+      "pct": 0.39
+    }
+  ],
+  "rates": [
+    {
+      "name": "US 10Y Treasury",
+      "value": 5.028,
+      "pct": 0.0
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Brent Crude",
+      "value": 90.8,
+      "pct": 0.17
+    }
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "value": 50375.4219,
+      "pct": 2.42
+    },
+    {
+      "name": "Ethereum",
+      "value": 1611.73,
+      "pct": 3.32
+    }
+  ],
+  "headlines": [
+    {
+      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+      "source": "Bloomberg",
+      "category": "macro",
+      "note": "China's central bank warned it would scrutinize 'irrational trading' after a bond rally pushed yields to record lows, signaling growing unease over financial stability."
+    },
+    {
+      "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+      "source": "Bloomberg",
+      "category": "macro",
+      "note": "Finland's assessment that it downed a likely Russian missile underscores persistent geopolitical risk on NATO's eastern flank."
+    },
+    {
+      "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+      "source": "Financial Times",
+      "category": "macro",
+      "note": "US corporate buybacks hit a record $1.2 trillion even as AI capex surges, with chipmakers and hardware firms picking up the repurchase slack from Big Tech hyperscalers."
+    },
+    {
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "note": "Bitcoin pushed back above the $50,000 mark in thin holiday trading as broader risk sentiment improved, though it remains well off its prior $60,000 highs."
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "note": "OpenAI's Sam Altman called for a dedicated federal AI safety agency, arguing that models are now surpassing human capability in some important respects."
+    }
+  ],
+  "summary": "Markets rallied broadly into the Christmas holiday week, with European and US equities up and Bitcoin reclaiming $50,000, even as central banks flagged fresh risks in bond markets and geopolitical tensions in Europe stayed elevated.",
+  "analyst_views": "Rick Heitzmann, founder of FirstMark Capital and an early Airbnb investor, says cybersecurity is his top investment theme for 2027 given the surge in AI-driven cyberattacks. Separately, Tom Lee defended his $188 million pay package at Bitmine even as the firm's shares and ether have each fallen roughly 50% this year, reflecting a bearish market reaction to the company's recent performance."
+}

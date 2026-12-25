@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:44:33Z",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T12:32:34Z",
+  "date": "2026-12-25",
   "indices": [
     {
       "name": "DAX",
@@ -21,86 +21,80 @@
     },
     {
       "name": "S&P 500",
-      "value": 7378.4399,
-      "pct": 0.82
+      "value": 7430.9302,
+      "pct": 0.71
     },
     {
       "name": "Euro Stoxx 50",
-      "value": 6241.5,
-      "pct": 0.0
+      "value": 6257.1899,
+      "pct": 0.25
     }
   ],
   "fx": [
     {
       "name": "EUR/USD",
-      "value": 1.0697,
-      "pct": -0.05
+      "value": 1.0716,
+      "pct": 0.39
     }
   ],
   "rates": [
     {
       "name": "US 10Y Treasury",
       "value": 5.028,
-      "pct": 0.34
+      "pct": 0.0
     }
   ],
   "commodities": [
     {
       "name": "Brent Crude",
-      "value": 87.84,
-      "pct": -3.1
+      "value": 90.8,
+      "pct": 0.17
     }
   ],
   "crypto": [
     {
       "name": "Bitcoin",
-      "value": 48443.8086,
-      "pct": 3.07
+      "value": 50375.4219,
+      "pct": 2.42
     },
     {
       "name": "Ethereum",
-      "value": 1566.15,
-      "pct": 2.76
+      "value": 1611.73,
+      "pct": 3.32
     }
   ],
   "headlines": [
     {
-      "title": "US & China Agree to Extend Trade Truce as Diesel Falls Below $5 a Gallon",
+      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
       "source": "Bloomberg",
       "category": "macro",
-      "note": "Washington and Beijing extended their tariff truce by six months even as new chip-export tensions and a Congressional push on export controls threaten to reignite friction."
+      "note": "China's central bank warned it would scrutinize 'irrational trading' after a bond rally pushed yields to record lows, signaling growing unease over financial stability."
     },
     {
-      "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap",
+      "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
       "source": "Bloomberg",
       "category": "macro",
-      "note": "US equities extended a back-to-back weekly advance as a rebound in AI-linked stocks offset lingering rate and growth concerns heading into year-end."
+      "note": "Finland's assessment that it downed a likely Russian missile underscores persistent geopolitical risk on NATO's eastern flank."
     },
     {
-      "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
-      "source": "Bloomberg",
+      "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+      "source": "Financial Times",
+      "category": "macro",
+      "note": "US corporate buybacks hit a record $1.2 trillion even as AI capex surges, with chipmakers and hardware firms picking up the repurchase slack from Big Tech hyperscalers."
+    },
+    {
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+      "source": "CoinDesk",
       "category": "crypto",
-      "note": "Bitcoin extended its recovery from a selloff tied to quantum-security fears, helped by falling oil prices and a broader risk-on tone."
+      "note": "Bitcoin pushed back above the $50,000 mark in thin holiday trading as broader risk sentiment improved, though it remains well off its prior $60,000 highs."
     },
     {
-      "title": "Tom Lee Defends $188 Million Bitmine Pay Package as Shares and Ether Suffer Steep Losses",
-      "source": "CNBC",
-      "category": "crypto",
-      "note": "Bitmine's roughly 51% share-price slide and ether's 48% drop this year have intensified scrutiny of executive pay even as the firm's chairman defends his compensation."
-    },
-    {
-      "title": "Sam Altman Proposes a New Federal Agency, Says AI Safety 'Requires the Attention of the Federal Government'",
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
       "source": "TechCrunch AI",
       "category": "ai",
-      "note": "OpenAI's CEO called for dedicated federal oversight of AI, arguing current models are already surpassing humans in some important respects."
-    },
-    {
-      "title": "Cloudflare Reports 3,000% Jump in Cyberattack Response Calls in December as AI Hacking Takes Off",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "note": "Cloudflare says AI-powered hacking tools are letting attackers, including nation-states, dramatically accelerate and scale their cyber campaigns."
+      "note": "OpenAI's Sam Altman called for a dedicated federal AI safety agency, arguing that models are now surpassing human capability in some important respects."
     }
   ],
-  "summary": "Markets closed broadly higher as oil slid and risk appetite improved on an AI-stock recovery and a US-China trade truce extension, even as rising Treasury yields and inflation data kept the Fed's rate path in focus.",
-  "analyst_views": "Tom Lee, chairman of Bitmine, publicly defended his $188 million pay package even as the company's shares and the ether holdings behind its strategy have fallen roughly 51% and 48% respectively this year, framing the losses as part of a longer-term bet. Separately, OpenAI's Sam Altman argued that AI models are now \"smarter than people in some important ways\" and called for a new federal agency to oversee AI safety, a warning framed around systemic risk rather than near-term market pricing."
+  "summary": "Markets rallied broadly into the Christmas holiday week, with European and US equities up and Bitcoin reclaiming $50,000, even as central banks flagged fresh risks in bond markets and geopolitical tensions in Europe stayed elevated.",
+  "analyst_views": "Rick Heitzmann, founder of FirstMark Capital and an early Airbnb investor, says cybersecurity is his top investment theme for 2027 given the surge in AI-driven cyberattacks. Separately, Tom Lee defended his $188 million pay package at Bitmine even as the firm's shares and ether have each fallen roughly 50% this year, reflecting a bearish market reaction to the company's recent performance."
 }
