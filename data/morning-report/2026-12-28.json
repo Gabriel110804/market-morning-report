@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-28T14:45:00Z",
+  "date": "2026-12-28",
+  "indices": [
+    {
+      "name": "DAX",
+      "value": 26380.9492,
+      "pct": 0.29,
+      "history": [
+        25315.6,
+        25358.32,
+        25141.77,
+        24823.37,
+        25175.51,
+        25464.88,
+        25786.97,
+        25939.93,
+        26305.62,
+        26380.95
+      ]
+    },
+    {
+      "name": "S&P 500",
+      "value": 7380.9302,
+      "pct": -0.67
+    },
+    {
+      "name": "Euro Stoxx 50",
+      "value": 6265.5801,
+      "pct": 0.39
+    }
+  ],
+  "fx": [
+    {
+      "name": "EUR/USD",
+      "value": 1.0679,
+      "pct": 0.04
+    }
+  ],
+  "rates": [
+    {
+      "name": "US 10Y Treasury",
+      "value": 5.021,
+      "pct": -0.14
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Brent Crude",
+      "value": 88.46,
+      "pct": -2.58
+    }
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "value": 48509.9219,
+      "pct": -1.48
+    },
+    {
+      "name": "Ethereum",
+      "value": 1537.95,
+      "pct": -2.51
+    }
+  ],
+  "headlines": [
+    {
+      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
+      "source": "Bloomberg",
+      "category": "macro",
+      "note": "US equities, emerging-market assets and crypto fell together as a US military strike on Cuba combined with fresh US-China chip trade tensions to boost the dollar and spook investors."
+    },
+    {
+      "title": "Trump says he will let export control bill become law without his signature",
+      "source": "CNBC",
+      "category": "macro",
+      "note": "Washington is set to let a bill restricting China's access to AI chips take effect automatically, reviving US-China trade and tech tensions."
+    },
+    {
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "source": "CNBC",
+      "category": "macro",
+      "note": "Trump escalated his attack on the Fed, branding it a bigger threat than geopolitical rivals while pressing for lower interest rates."
+    },
+    {
+      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "note": "Bitcoin fell below $48,500 as the chip-curb decision and Cuba strike drove a broad risk-off move across crypto markets."
+    },
+    {
+      "title": "Google just pulled off a surprising AI comeback. Here's how.",
+      "source": "MarketWatch",
+      "category": "ai",
+      "note": "After missed deadlines and an Alphabet share selloff, Google's Gemini models have regained ground in the AI race."
+    }
+  ],
+  "summary": "Markets sold off and the dollar jumped as a US airstrike on Cuba and Trump's green light for new China chip-export curbs rattled stocks, crypto and emerging-market assets, while oil and gold also slid on the risk-off mood.",
+  "analyst_views": ""
+}
