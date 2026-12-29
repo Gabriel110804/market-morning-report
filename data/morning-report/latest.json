@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-28T14:45:00Z",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T13:52:13Z",
+  "date": "2026-12-29",
   "indices": [
     {
       "name": "DAX",
-      "value": 26380.9492,
-      "pct": 0.29,
+      "value": 26456.9297,
+      "pct": 0.01,
       "history": [
-        25315.6,
         25358.32,
         25141.77,
         24823.37,
@@ -16,85 +15,92 @@
         25786.97,
         25939.93,
         26305.62,
-        26380.95
+        26454.58,
+        26456.93
       ]
     },
     {
       "name": "S&P 500",
-      "value": 7380.9302,
-      "pct": -0.67
+      "value": 7418.9702,
+      "pct": -0.16
     },
     {
       "name": "Euro Stoxx 50",
-      "value": 6265.5801,
-      "pct": 0.39
+      "value": 6291.1401,
+      "pct": 0.01
     }
   ],
   "fx": [
     {
       "name": "EUR/USD",
-      "value": 1.0679,
-      "pct": 0.04
+      "value": 1.0678,
+      "pct": -0.19
     }
   ],
   "rates": [
     {
       "name": "US 10Y Treasury",
-      "value": 5.021,
-      "pct": -0.14
+      "value": 5.06,
+      "pct": 0.48
     }
   ],
   "commodities": [
     {
       "name": "Brent Crude",
-      "value": 88.46,
-      "pct": -2.58
+      "value": 88.03,
+      "pct": -2.35
     }
   ],
   "crypto": [
     {
       "name": "Bitcoin",
-      "value": 48509.9219,
-      "pct": -1.48
+      "value": 48225.2617,
+      "pct": -1.51
     },
     {
       "name": "Ethereum",
-      "value": 1537.95,
-      "pct": -2.51
+      "value": 1545.76,
+      "pct": -1.72
     }
   ],
   "headlines": [
     {
-      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
+      "title": "Treasuries Fall as Cuba Attack Stokes Fiscal and Inflation Angst",
       "source": "Bloomberg",
       "category": "macro",
-      "note": "US equities, emerging-market assets and crypto fell together as a US military strike on Cuba combined with fresh US-China chip trade tensions to boost the dollar and spook investors."
+      "note": "US strikes on Cuba sent Treasury yields above 5% on fears of prolonged conflict fueling inflation and government spending."
     },
     {
-      "title": "Trump says he will let export control bill become law without his signature",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
       "source": "CNBC",
       "category": "macro",
-      "note": "Washington is set to let a bill restricting China's access to AI chips take effect automatically, reviving US-China trade and tech tensions."
+      "note": "Escalating tensions in the Strait of Hormuz and Iran's wavering stance on talks add a fresh geopolitical risk premium to oil and shipping markets."
     },
     {
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "source": "CNBC",
-      "category": "macro",
-      "note": "Trump escalated his attack on the Fed, branding it a bigger threat than geopolitical rivals while pressing for lower interest rates."
-    },
-    {
-      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
       "source": "CoinDesk",
       "category": "crypto",
-      "note": "Bitcoin fell below $48,500 as the chip-curb decision and Cuba strike drove a broad risk-off move across crypto markets."
+      "note": "Tether's growing dominance of crypto market share is being read as a bearish signal for bitcoin even as broader tokens slipped alongside yesterday's close."
     },
     {
-      "title": "Google just pulled off a surprising AI comeback. Here's how.",
+      "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
       "source": "MarketWatch",
       "category": "ai",
-      "note": "After missed deadlines and an Alphabet share selloff, Google's Gemini models have regained ground in the AI race."
+      "note": "OpenAI is emerging as a potential blockbuster IPO candidate alongside Databricks, Lambda AI and Nscale as AI firms eye public markets in 2027."
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "note": "A White House warning links proposed chip export controls directly to escalating US-China tensions over Taiwan, intertwining AI policy with hard geopolitics."
+    },
+    {
+      "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
+      "source": "MarketWatch",
+      "category": "macro",
+      "note": "Weak demand at Treasury auctions, colliding with hyperscaler borrowing needs and record deficits, is dragging global bond markets lower."
     }
   ],
-  "summary": "Markets sold off and the dollar jumped as a US airstrike on Cuba and Trump's green light for new China chip-export curbs rattled stocks, crypto and emerging-market assets, while oil and gold also slid on the risk-off mood.",
-  "analyst_views": ""
+  "summary": "Markets turned risk-off as US strikes on Cuba and Hormuz tensions pushed Treasury yields above 5% and rattled equities, oil and gold, while crypto and tech sectors saw their own distinct turbulence.",
+  "analyst_views": "Energy Aspects' Amrita Sen called shorting crude a \"dangerous trade,\" expecting choppy but resilient oil prices to persist into the first half of 2027. Economist Mark Zandi weighed in on how much further shock the US economy could absorb before tipping into recession, with the 10-year Treasury yield already above 5%. CNBC's Mike Khouw flagged Nvidia as a potential \"coiled spring\" and contrarian pick for 2027, suggesting upside is underappreciated by the market."
 }
