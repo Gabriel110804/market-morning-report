@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-30T13:05:18Z",
+  "date": "2026-12-30",
+  "indices": [
+    {
+      "name": "DAX",
+      "value": 26559.4492,
+      "pct": 0.25,
+      "history": [
+        25141.77,
+        24823.37,
+        25175.51,
+        25464.88,
+        25786.97,
+        25939.93,
+        26305.62,
+        26454.58,
+        26493.64,
+        26559.45
+      ]
+    },
+    {
+      "name": "S&P 500",
+      "value": 7393.3999,
+      "pct": -0.34
+    },
+    {
+      "name": "Euro Stoxx 50",
+      "value": 6308.3501,
+      "pct": 0.18
+    }
+  ],
+  "fx": [
+    {
+      "name": "EUR/USD",
+      "value": 1.0606,
+      "pct": -0.66
+    }
+  ],
+  "rates": [
+    {
+      "name": "US 10Y Treasury",
+      "value": 5.064,
+      "pct": 0.56
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Brent Crude",
+      "value": 85.13,
+      "pct": -4.74
+    }
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "value": 48568.3984,
+      "pct": 1.11
+    },
+    {
+      "name": "Ethereum",
+      "value": 1575.38,
+      "pct": 2.55
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Stocks Drift Into Year-End With Fed Minutes Ahead: Markets Wrap",
+      "source": "Bloomberg",
+      "category": "macro",
+      "note": "Global equities eased into the year's penultimate session as investors awaited Fed meeting minutes for signals on the 2024 rate path."
+    },
+    {
+      "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+      "source": "Bloomberg",
+      "category": "macro",
+      "note": "Sumitomo Mitsui's $5.7 billion takeover of Yes Bank marks Japan's biggest foreign financial-sector bet in India."
+    },
+    {
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "note": "Bitcoin and XRP remain mired in extended drawdowns even as broader risk sentiment shows signs of stabilizing."
+    },
+    {
+      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "note": "Regulators rejected Naver's bid to acquire Upbit's parent, a setback for consolidation in Asia's crypto exchange sector."
+    },
+    {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "source": "CNBC",
+      "category": "ai",
+      "note": "Oracle is reportedly securing custom Broadcom chips to lease to OpenAI, a move that would reduce OpenAI's dependence on Nvidia for inference workloads."
+    },
+    {
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "source": "CNBC",
+      "category": "ai",
+      "note": "Google disclosed that a hacker used stolen employee credentials to exfiltrate source code from two Gemini AI models in a testing environment."
+    }
+  ],
+  "summary": "Markets drifted lower into year-end as Wall Street's recent 'death crosses' and oil's sharp slide fed caution ahead of Fed minutes, even as Bitcoin and Ether bounced off depressed levels.",
+  "analyst_views": "Tom Lee, cited by MarketWatch, argues the Fed could turn neutral in 2027 before pivoting to looser policy sooner than markets currently price in, a dovish view. By contrast, Kevin Mahn of Hennion & Walsh Asset Management told Bloomberg he expects continued volatility in 2027 and is urging diversification rather than a straightforward bullish call. Separately, CNBC noted a split among unnamed commentators on 2027 bitcoin price targets ranging from $25,000 to $150,000, reflecting wide disagreement on crypto's trajectory after a year that fell short of widely predicted new highs."
+}

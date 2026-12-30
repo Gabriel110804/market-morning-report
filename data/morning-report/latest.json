@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-29T13:52:13Z",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-30T13:05:18Z",
+  "date": "2026-12-30",
   "indices": [
     {
       "name": "DAX",
-      "value": 26456.9297,
-      "pct": 0.01,
+      "value": 26559.4492,
+      "pct": 0.25,
       "history": [
-        25358.32,
         25141.77,
         24823.37,
         25175.51,
@@ -16,91 +15,92 @@
         25939.93,
         26305.62,
         26454.58,
-        26456.93
+        26493.64,
+        26559.45
       ]
     },
     {
       "name": "S&P 500",
-      "value": 7418.9702,
-      "pct": -0.16
+      "value": 7393.3999,
+      "pct": -0.34
     },
     {
       "name": "Euro Stoxx 50",
-      "value": 6291.1401,
-      "pct": 0.01
+      "value": 6308.3501,
+      "pct": 0.18
     }
   ],
   "fx": [
     {
       "name": "EUR/USD",
-      "value": 1.0678,
-      "pct": -0.19
+      "value": 1.0606,
+      "pct": -0.66
     }
   ],
   "rates": [
     {
       "name": "US 10Y Treasury",
-      "value": 5.06,
-      "pct": 0.48
+      "value": 5.064,
+      "pct": 0.56
     }
   ],
   "commodities": [
     {
       "name": "Brent Crude",
-      "value": 88.03,
-      "pct": -2.35
+      "value": 85.13,
+      "pct": -4.74
     }
   ],
   "crypto": [
     {
       "name": "Bitcoin",
-      "value": 48225.2617,
-      "pct": -1.51
+      "value": 48568.3984,
+      "pct": 1.11
     },
     {
       "name": "Ethereum",
-      "value": 1545.76,
-      "pct": -1.72
+      "value": 1575.38,
+      "pct": 2.55
     }
   ],
   "headlines": [
     {
-      "title": "Treasuries Fall as Cuba Attack Stokes Fiscal and Inflation Angst",
+      "title": "Stocks Drift Into Year-End With Fed Minutes Ahead: Markets Wrap",
       "source": "Bloomberg",
       "category": "macro",
-      "note": "US strikes on Cuba sent Treasury yields above 5% on fears of prolonged conflict fueling inflation and government spending."
+      "note": "Global equities eased into the year's penultimate session as investors awaited Fed meeting minutes for signals on the 2024 rate path."
     },
     {
-      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-      "source": "CNBC",
+      "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+      "source": "Bloomberg",
       "category": "macro",
-      "note": "Escalating tensions in the Strait of Hormuz and Iran's wavering stance on talks add a fresh geopolitical risk premium to oil and shipping markets."
+      "note": "Sumitomo Mitsui's $5.7 billion takeover of Yes Bank marks Japan's biggest foreign financial-sector bet in India."
     },
     {
-      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
       "source": "CoinDesk",
       "category": "crypto",
-      "note": "Tether's growing dominance of crypto market share is being read as a bearish signal for bitcoin even as broader tokens slipped alongside yesterday's close."
+      "note": "Bitcoin and XRP remain mired in extended drawdowns even as broader risk sentiment shows signs of stabilizing."
     },
     {
-      "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
-      "source": "MarketWatch",
+      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "note": "Regulators rejected Naver's bid to acquire Upbit's parent, a setback for consolidation in Asia's crypto exchange sector."
+    },
+    {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "source": "CNBC",
       "category": "ai",
-      "note": "OpenAI is emerging as a potential blockbuster IPO candidate alongside Databricks, Lambda AI and Nscale as AI firms eye public markets in 2027."
+      "note": "Oracle is reportedly securing custom Broadcom chips to lease to OpenAI, a move that would reduce OpenAI's dependence on Nvidia for inference workloads."
     },
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
-      "source": "TechCrunch AI",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "source": "CNBC",
       "category": "ai",
-      "note": "A White House warning links proposed chip export controls directly to escalating US-China tensions over Taiwan, intertwining AI policy with hard geopolitics."
-    },
-    {
-      "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
-      "source": "MarketWatch",
-      "category": "macro",
-      "note": "Weak demand at Treasury auctions, colliding with hyperscaler borrowing needs and record deficits, is dragging global bond markets lower."
+      "note": "Google disclosed that a hacker used stolen employee credentials to exfiltrate source code from two Gemini AI models in a testing environment."
     }
   ],
-  "summary": "Markets turned risk-off as US strikes on Cuba and Hormuz tensions pushed Treasury yields above 5% and rattled equities, oil and gold, while crypto and tech sectors saw their own distinct turbulence.",
-  "analyst_views": "Energy Aspects' Amrita Sen called shorting crude a \"dangerous trade,\" expecting choppy but resilient oil prices to persist into the first half of 2027. Economist Mark Zandi weighed in on how much further shock the US economy could absorb before tipping into recession, with the 10-year Treasury yield already above 5%. CNBC's Mike Khouw flagged Nvidia as a potential \"coiled spring\" and contrarian pick for 2027, suggesting upside is underappreciated by the market."
+  "summary": "Markets drifted lower into year-end as Wall Street's recent 'death crosses' and oil's sharp slide fed caution ahead of Fed minutes, even as Bitcoin and Ether bounced off depressed levels.",
+  "analyst_views": "Tom Lee, cited by MarketWatch, argues the Fed could turn neutral in 2027 before pivoting to looser policy sooner than markets currently price in, a dovish view. By contrast, Kevin Mahn of Hennion & Walsh Asset Management told Bloomberg he expects continued volatility in 2027 and is urging diversification rather than a straightforward bullish call. Separately, CNBC noted a split among unnamed commentators on 2027 bitcoin price targets ranging from $25,000 to $150,000, reflecting wide disagreement on crypto's trajectory after a year that fell short of widely predicted new highs."
 }
