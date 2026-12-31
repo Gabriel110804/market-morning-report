@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T13:05:18Z",
-  "date": "2026-12-30",
+  "generated_at": "2026-12-31T13:25:09Z",
+  "date": "2026-12-31",
   "indices": [
     {
       "name": "DAX",
-      "value": 26559.4492,
-      "pct": 0.25,
+      "value": 26585.0605,
+      "pct": 0.35,
       "history": [
         25141.77,
         24823.37,
@@ -16,91 +16,91 @@
         26305.62,
         26454.58,
         26493.64,
-        26559.45
+        26585.06
       ]
     },
     {
       "name": "S&P 500",
-      "value": 7393.3999,
-      "pct": -0.34
+      "value": 7331.4399,
+      "pct": -0.84
     },
     {
       "name": "Euro Stoxx 50",
-      "value": 6308.3501,
-      "pct": 0.18
+      "value": 6311.3198,
+      "pct": 0.0
     }
   ],
   "fx": [
     {
       "name": "EUR/USD",
-      "value": 1.0606,
-      "pct": -0.66
+      "value": 1.058,
+      "pct": -0.47
     }
   ],
   "rates": [
     {
       "name": "US 10Y Treasury",
-      "value": 5.064,
-      "pct": 0.56
+      "value": 5.056,
+      "pct": -0.16
     }
   ],
   "commodities": [
     {
       "name": "Brent Crude",
-      "value": 85.13,
-      "pct": -4.74
+      "value": 89.03,
+      "pct": 2.3
     }
   ],
   "crypto": [
     {
       "name": "Bitcoin",
-      "value": 48568.3984,
-      "pct": 1.11
+      "value": 50844.3906,
+      "pct": 1.81
     },
     {
       "name": "Ethereum",
-      "value": 1575.38,
-      "pct": 2.55
+      "value": 1632.91,
+      "pct": 2.41
     }
   ],
   "headlines": [
     {
-      "title": "Stocks Drift Into Year-End With Fed Minutes Ahead: Markets Wrap",
-      "source": "Bloomberg",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "source": "CNBC",
       "category": "macro",
-      "note": "Global equities eased into the year's penultimate session as investors awaited Fed meeting minutes for signals on the 2024 rate path."
+      "note": "December FOMC minutes revealed a more hawkish tilt, with some officials open to larger rate hikes, sending Treasury yields toward 27-year highs."
     },
     {
-      "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
-      "source": "Bloomberg",
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC",
       "category": "macro",
-      "note": "Sumitomo Mitsui's $5.7 billion takeover of Yes Bank marks Japan's biggest foreign financial-sector bet in India."
+      "note": "Crude surged after reports that Trump is considering fresh military action against Iran, compounding inflation worries into year-end."
     },
     {
-      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "title": "Copper surges after Trump imposes new tariff",
+      "source": "Financial Times",
+      "category": "macro",
+      "note": "A new 15% US tariff on refined copper imports, rising to 30% in 2028, sent copper futures sharply higher and rattled equity futures."
+    },
+    {
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
       "source": "CoinDesk",
       "category": "crypto",
-      "note": "Bitcoin and XRP remain mired in extended drawdowns even as broader risk sentiment shows signs of stabilizing."
+      "note": "Bitcoin pushed above $51,000 while privacy coins Zcash and Dash posted standout gains in an otherwise jittery risk environment."
     },
     {
-      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
       "source": "CoinDesk",
       "category": "crypto",
-      "note": "Regulators rejected Naver's bid to acquire Upbit's parent, a setback for consolidation in Asia's crypto exchange sector."
+      "note": "A Solana deposit vulnerability was blamed for an $87.5 million theft of corporate funds from Coinbase, highlighting lingering security risks in crypto infrastructure."
     },
     {
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "title": "Google says the Gemini hack was material. It hasn't said why",
       "source": "CNBC",
       "category": "ai",
-      "note": "Oracle is reportedly securing custom Broadcom chips to lease to OpenAI, a move that would reduce OpenAI's dependence on Nvidia for inference workloads."
-    },
-    {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "source": "CNBC",
-      "category": "ai",
-      "note": "Google disclosed that a hacker used stolen employee credentials to exfiltrate source code from two Gemini AI models in a testing environment."
+      "note": "Alphabet disclosed a security breach tied to its Gemini AI models via an SEC filing, deeming it material without detailing the cause."
     }
   ],
-  "summary": "Markets drifted lower into year-end as Wall Street's recent 'death crosses' and oil's sharp slide fed caution ahead of Fed minutes, even as Bitcoin and Ether bounced off depressed levels.",
-  "analyst_views": "Tom Lee, cited by MarketWatch, argues the Fed could turn neutral in 2027 before pivoting to looser policy sooner than markets currently price in, a dovish view. By contrast, Kevin Mahn of Hennion & Walsh Asset Management told Bloomberg he expects continued volatility in 2027 and is urging diversification rather than a straightforward bullish call. Separately, CNBC noted a split among unnamed commentators on 2027 bitcoin price targets ranging from $25,000 to $150,000, reflecting wide disagreement on crypto's trajectory after a year that fell short of widely predicted new highs."
+  "summary": "Markets closed out the year on edge as surging oil and copper prices reignited inflation fears, hawkish Fed minutes pushed Treasury yields to 27-year highs, and geopolitical risk around Iran and Taiwan added to the uncertain backdrop for 2027.",
+  "analyst_views": "Cameron Dawson, chief investment officer at NewEdge Wealth, argued on Bloomberg Television that markets have not yet seen peak Fed hawkishness and could find themselves fighting the Fed again in early 2027. Separately, Wall Street strategists cited by MarketWatch named Micron among stocks expected to regain momentum in 2027 on AI-driven memory demand, while also flagging Elon Musk's $1 trillion SpaceX revenue target for 2027 as less outlandish given the market's view of SpaceX as an AI infrastructure play."
 }

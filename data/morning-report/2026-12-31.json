@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-31T13:25:09Z",
+  "date": "2026-12-31",
+  "indices": [
+    {
+      "name": "DAX",
+      "value": 26585.0605,
+      "pct": 0.35,
+      "history": [
+        25141.77,
+        24823.37,
+        25175.51,
+        25464.88,
+        25786.97,
+        25939.93,
+        26305.62,
+        26454.58,
+        26493.64,
+        26585.06
+      ]
+    },
+    {
+      "name": "S&P 500",
+      "value": 7331.4399,
+      "pct": -0.84
+    },
+    {
+      "name": "Euro Stoxx 50",
+      "value": 6311.3198,
+      "pct": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "name": "EUR/USD",
+      "value": 1.058,
+      "pct": -0.47
+    }
+  ],
+  "rates": [
+    {
+      "name": "US 10Y Treasury",
+      "value": 5.056,
+      "pct": -0.16
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Brent Crude",
+      "value": 89.03,
+      "pct": 2.3
+    }
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "value": 50844.3906,
+      "pct": 1.81
+    },
+    {
+      "name": "Ethereum",
+      "value": 1632.91,
+      "pct": 2.41
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "source": "CNBC",
+      "category": "macro",
+      "note": "December FOMC minutes revealed a more hawkish tilt, with some officials open to larger rate hikes, sending Treasury yields toward 27-year highs."
+    },
+    {
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC",
+      "category": "macro",
+      "note": "Crude surged after reports that Trump is considering fresh military action against Iran, compounding inflation worries into year-end."
+    },
+    {
+      "title": "Copper surges after Trump imposes new tariff",
+      "source": "Financial Times",
+      "category": "macro",
+      "note": "A new 15% US tariff on refined copper imports, rising to 30% in 2028, sent copper futures sharply higher and rattled equity futures."
+    },
+    {
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "note": "Bitcoin pushed above $51,000 while privacy coins Zcash and Dash posted standout gains in an otherwise jittery risk environment."
+    },
+    {
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "note": "A Solana deposit vulnerability was blamed for an $87.5 million theft of corporate funds from Coinbase, highlighting lingering security risks in crypto infrastructure."
+    },
+    {
+      "title": "Google says the Gemini hack was material. It hasn't said why",
+      "source": "CNBC",
+      "category": "ai",
+      "note": "Alphabet disclosed a security breach tied to its Gemini AI models via an SEC filing, deeming it material without detailing the cause."
+    }
+  ],
+  "summary": "Markets closed out the year on edge as surging oil and copper prices reignited inflation fears, hawkish Fed minutes pushed Treasury yields to 27-year highs, and geopolitical risk around Iran and Taiwan added to the uncertain backdrop for 2027.",
+  "analyst_views": "Cameron Dawson, chief investment officer at NewEdge Wealth, argued on Bloomberg Television that markets have not yet seen peak Fed hawkishness and could find themselves fighting the Fed again in early 2027. Separately, Wall Street strategists cited by MarketWatch named Micron among stocks expected to regain momentum in 2027 on AI-driven memory demand, while also flagging Elon Musk's $1 trillion SpaceX revenue target for 2027 as less outlandish given the market's view of SpaceX as an AI infrastructure play."
+}
