@@ -1,0 +1,100 @@
+{
+  "generated_at": "2027-01-01T13:54:39Z",
+  "date": "2027-01-01",
+  "indices": [
+    {
+      "name": "DAX",
+      "value": 26585.0605,
+      "pct": 0.35,
+      "history": [
+        25141.77,
+        24823.37,
+        25175.51,
+        25464.88,
+        25786.97,
+        25939.93,
+        26305.62,
+        26454.58,
+        26493.64,
+        26585.06
+      ]
+    },
+    {
+      "name": "S&P 500",
+      "value": 7265.6099,
+      "pct": -0.9
+    },
+    {
+      "name": "Euro Stoxx 50",
+      "value": 6300.8101,
+      "pct": -0.17
+    }
+  ],
+  "fx": [
+    {
+      "name": "EUR/USD",
+      "value": 1.0552,
+      "pct": -0.43
+    }
+  ],
+  "rates": [
+    {
+      "name": "US 10Y Treasury",
+      "value": 5.2,
+      "pct": 2.85
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Brent Crude",
+      "value": 90.33,
+      "pct": 3.79
+    }
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "value": 49501.3711,
+      "pct": 0.36
+    },
+    {
+      "name": "Ethereum",
+      "value": 1620.65,
+      "pct": 1.44
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+      "source": "Financial Times",
+      "category": "macro",
+      "note": "Traders pushed oil and yields sharply higher on fears of an imminent US military escalation against Iran."
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "source": "CNBC",
+      "category": "macro",
+      "note": "The White House escalated its trade fight with Canada, citing national security concerns over auto imports."
+    },
+    {
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "source": "CoinDesk",
+      "category": "macro",
+      "note": "Minutes revealed a more hawkish Fed stance than expected, sending tech shares to session lows."
+    },
+    {
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "note": "Bitcoin rallied past $51,000 even as bond-market turmoil rattled risk assets, with privacy coins ZEC and DASH outperforming."
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "note": "Researchers report AI systems generating novel mathematical ideas that are puzzling even specialists in the field."
+    }
+  ],
+  "summary": "Markets closed the year under pressure as surging oil and Treasury yields on Iran-strike fears, fresh Trump tariffs on Canada and copper, and a hawkish Fed combined to drag stocks lower and cap a rocky finish to 2026.",
+  "analyst_views": "CNBC reports that analysts are \"betting on a big 2027 comeback\" for Nvidia after its worst year since 2022, pointing to recent moves to offset competition and national-security concerns as potential catalysts. Separately, CNBC's energy outlook notes that solar, wind, nuclear and battery-storage stocks sit well below analysts' median price targets heading into 2027, implying room for recovery if buyers return. On the geopolitical front, CNBC headlines that \"analysts differ on the prospects for a ceasefire\" between the U.S. and Iran in 2027, reflecting a split view on how the standoff will resolve."
+}
